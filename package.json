@@ -1,0 +1,32 @@
+{
+  "name": "weiyang-ai",
+  "version": "1.0.0",
+  "description": "Zero-dependency Multi-AI Governance, Subscription Quota Router, Shadow Git Guard & MCP Control Plane for Local AI Agents.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "weiyang": "./bin/weiyang.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/weiyang.mjs ui",
+    "doctor": "node ./bin/weiyang.mjs doctor",
+    "mcp": "node ./bin/weiyang.mjs mcp",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "ai-agent",
+    "mcp",
+    "multi-agent",
+    "governance",
+    "claude-code",
+    "codex",
+    "gemini",
+    "cursor",
+    "local-first",
+    "zero-dependency"
+  ],
+  "repository": "github:soldierking04d/weiyang-ai"
+}
